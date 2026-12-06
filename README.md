@@ -2,14 +2,14 @@
 
 플레이스테이션 **포포로크로이스 이야기 II**(ポポロクロイス物語II) 한글패치입니다.
 
-- 블로그 소개글: https://dwyn.tistory.com/
+- 블로그 소개글: https://dwyn.tistory.com/15
 - 최신 버전 다운로드: [Releases](../../releases/latest)
 - 버그 제보: [Issues → 버그 제보](../../issues/new/choose)
 <!-- - 후원: https://litt.ly/dwyn -->
 
 ## 작업 사항 및 변경 이력
 
-주요 작업 사항, 추가 기능, 변경 이력 등 자세한 내용은 **[블로그](https://dwyn.tistory.com/)** 글을 참조해 주세요.
+주요 작업 사항, 추가 기능, 변경 이력 등 자세한 내용은 **[블로그](https://dwyn.tistory.com/15)** 글을 참조해 주세요.
 
 본 한글패치의 정보를 공유하실 때는 블로그 패치 글로 링크를 걸어 주세요.
 
